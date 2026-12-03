@@ -8,7 +8,8 @@
     "description": "实时语音聊天：支持服务端混音并本地语音转文字，混合音频流与字幕回传客户端",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "social"
     ],
     "avatar_url": ""
   },
